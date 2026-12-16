@@ -41,7 +41,7 @@ Download placeholders:
 
 ## Code of Conduct
 
-Please adhere to our [Code of Conduct](CODE_OF_CONDUCT.md) in all your interactions with the project.
+Please adhere to our [Code of Conduct](./CODE_OF_CONDUCT.md) in all your interactions with the project.
 
 ## Getting Help
 
